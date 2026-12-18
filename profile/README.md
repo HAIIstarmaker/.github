@@ -38,6 +38,5 @@
 | Repo | 說明 |
 |---|---|
 | [**official**](https://github.com/HAIIstarmaker/official) | 正式版，GitHub Pages 線上遊玩 |
-| [**demo**](https://github.com/HAIIstarmaker/demo) | 開發版，新功能先在這裡測（僅成員可見） |
 
 <p align="center"><sub>劇情由 AI 生成，人物、團體和公司皆為虛構。</sub></p>
