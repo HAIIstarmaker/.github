@@ -19,10 +19,11 @@
 
 ## 💫 預設團成員
 
-<table align="center">
-<tr><td align="center"><img src="https://raw.githubusercontent.com/HAIIstarmaker/official/main/%E5%9C%96%E7%89%87/%E5%B0%8F%E5%9C%96/%E9%A0%90%E8%A8%AD%E5%9C%98/%E4%BA%88%E6%99%B4.png.webp" width="96" height="96" alt="予晴"><br><sub>予晴</sub></td><td align="center"><img src="https://raw.githubusercontent.com/HAIIstarmaker/official/main/%E5%9C%96%E7%89%87/%E5%B0%8F%E5%9C%96/%E9%A0%90%E8%A8%AD%E5%9C%98/%E4%BB%A5%E5%B2%91.png.webp" width="96" height="96" alt="以岑"><br><sub>以岑</sub></td><td align="center"><img src="https://raw.githubusercontent.com/HAIIstarmaker/official/main/%E5%9C%96%E7%89%87/%E5%B0%8F%E5%9C%96/%E9%A0%90%E8%A8%AD%E5%9C%98/%E5%A4%8F%E6%A2%A8.png.webp" width="96" height="96" alt="夏梨"><br><sub>夏梨</sub></td><td align="center"><img src="https://raw.githubusercontent.com/HAIIstarmaker/official/main/%E5%9C%96%E7%89%87/%E5%B0%8F%E5%9C%96/%E9%A0%90%E8%A8%AD%E5%9C%98/%E5%AE%89%E8%8B%A5.png.webp" width="96" height="96" alt="安若"><br><sub>安若</sub></td></tr>
-<tr><td align="center"><img src="https://raw.githubusercontent.com/HAIIstarmaker/official/main/%E5%9C%96%E7%89%87/%E5%B0%8F%E5%9C%96/%E9%A0%90%E8%A8%AD%E5%9C%98/%E5%90%91%E9%99%BD.png.webp" width="96" height="96" alt="向陽"><br><sub>向陽</sub></td><td align="center"><img src="https://raw.githubusercontent.com/HAIIstarmaker/official/main/%E5%9C%96%E7%89%87/%E5%B0%8F%E5%9C%96/%E9%A0%90%E8%A8%AD%E5%9C%98/%E5%AD%A3%E7%99%BD.png.webp" width="96" height="96" alt="季白"><br><sub>季白</sub></td><td align="center"><img src="https://raw.githubusercontent.com/HAIIstarmaker/official/main/%E5%9C%96%E7%89%87/%E5%B0%8F%E5%9C%96/%E9%A0%90%E8%A8%AD%E5%9C%98/%E7%A8%8B%E7%87%81.png.webp" width="96" height="96" alt="程燁"><br><sub>程燁</sub></td><td align="center"><img src="https://raw.githubusercontent.com/HAIIstarmaker/official/main/%E5%9C%96%E7%89%87/%E5%B0%8F%E5%9C%96/%E9%A0%90%E8%A8%AD%E5%9C%98/%E8%A8%80%E6%BE%88.png.webp" width="96" height="96" alt="言澈"><br><sub>言澈</sub></td></tr>
-</table>
+<p align="center"><b>Lumière（微光）</b></p>
+<table align="center"><tr><td align="center"><img src="members/xiali.jpg" width="88" height="88" alt="夏梨"><br><sub>夏梨</sub></td><td align="center"><img src="members/yicen.jpg" width="88" height="88" alt="以岑"><br><sub>以岑</sub></td><td align="center"><img src="members/anruo.jpg" width="88" height="88" alt="安若"><br><sub>安若</sub></td><td align="center"><img src="members/yuqing.jpg" width="88" height="88" alt="予晴"><br><sub>予晴</sub></td></tr></table>
+
+<p align="center"><b>Prism-Pulse（光稜節拍）</b></p>
+<table align="center"><tr><td align="center"><img src="members/linxu.jpg" width="88" height="88" alt="林敘"><br><sub>林敘</sub></td><td align="center"><img src="members/jibai.jpg" width="88" height="88" alt="季白"><br><sub>季白</sub></td><td align="center"><img src="members/yanche.jpg" width="88" height="88" alt="言澈"><br><sub>言澈</sub></td><td align="center"><img src="members/xiangyang.jpg" width="88" height="88" alt="向陽"><br><sub>向陽</sub></td><td align="center"><img src="members/chengye.jpg" width="88" height="88" alt="程燁"><br><sub>程燁</sub></td></tr></table>
 
 ## 🎮 怎麼玩
 
